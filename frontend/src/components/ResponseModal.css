@@ -1,0 +1,68 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.modal-content {
+  background: #fff;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fafafa;
+}
+.modal-header h3 { margin: 0; }
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+  color: #999;
+}
+.modal-close:hover { color: #333; }
+.modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  background: #f5f5f5;
+}
+.modal-body section {
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.modal-body h4 {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0e0e0;
+}
+.method-badge, .status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  color: #fff;
+}
+.method-GET { background: #61affe; }
+.method-POST { background: #49cc90; }
+.method-PUT, .method-PATCH { background: #fca130; }
+.method-DELETE { background: #f93e3e; }
+.status-2xx { background: #49cc90; }
+.status-4xx { background: #fca130; }
+.status-5xx { background: #f93e3e; }

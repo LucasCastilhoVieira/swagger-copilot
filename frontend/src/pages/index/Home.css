@@ -1,0 +1,118 @@
+/* RESET E FUNDO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html, #root, main {
+  height: 100%;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+}
+
+/* CONTAINER PRINCIPAL */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+/* TÍTULO */
+.title {
+  text-align: center;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  font-size: 3rem;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+/* IMAGEM */
+.robot {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+  margin: 0 auto 40px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.robot:hover {
+  transform: scale(1.05);
+}
+
+/* FORMULÁRIO CONTAINER (preencher mais a tela) */
+.form-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* FORMULÁRIO */
+.api-form {
+  background-color: #ffffff;
+  padding: 50px 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.api-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.2);
+}
+
+.form-text {
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* INPUT */
+.api-input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #d1dce5;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.api-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.3);
+  outline: none;
+}
+
+/* BOTÃO */
+.api-button {
+  width: 100%;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: #fff;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.api-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.api-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.form-error { color: #c0392b; font-size: 13px; margin: 6px 0 0; }
